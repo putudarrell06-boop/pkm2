@@ -1,0 +1,58 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Statistik Puskesmas</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="icon" href="assets/img/logo.png" type="image/png">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <header>
+    <h1>Statistik Puskesmas II Jembrana</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="wilayah.html">Gambaran Wilayah</a></li>
+        <li><a href="about.html">Profil Puskesmas</a></li>
+        <li><a href="statistik.html" class="active">Statistik</a></li>
+        <li><a href="kontak.html">Kontak</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Distribusi Penduduk per Desa</h2>
+    <canvas id="chartPenduduk"></canvas>
+
+    <h2>Komposisi Umur</h2>
+    <canvas id="chartUmur"></canvas>
+
+    <h2>Tingkat Pendidikan</h2>
+    <canvas id="chartPendidikan"></canvas>
+
+    <h2>Pekerjaan Penduduk</h2>
+    <canvas id="chartPekerjaan"></canvas>
+
+    <h2>Angka Kematian Bayi (2022–2024)</h2>
+    <canvas id="chartAKB"></canvas>
+
+    <h2>Kasus DBD per Desa</h2>
+    <canvas id="chartDBD"></canvas>
+
+    <h2>Kasus Diare per Desa</h2>
+    <canvas id="chartDiare"></canvas>
+
+    <h2>Indikator & Target 2024</h2>
+    <canvas id="chartRadar"></canvas>
+  </main>
+
+  <footer>
+    <p>&copy; 2024 UPTD Puskesmas II Jembrana</p>
+  </footer>
+
+  <script src="assets/js/statistik.js"></script>
+</body>
+</html>
